@@ -1,0 +1,161 @@
+2026-03-11 10:33:20 - INFO - ================================================================================
+2026-03-11 10:33:20 - INFO - AUTO TEST RUNNER - WAREHOUSE MANAGEMENT APP
+2026-03-11 10:33:20 - INFO - ================================================================================
+2026-03-11 10:33:20 - INFO - 🧪 Starting comprehensive UI and functionality testing...
+2026-03-11 10:33:20 - INFO - 
+============================================================
+2026-03-11 10:33:20 - INFO - Running: Application Initialization
+2026-03-11 10:33:20 - INFO - ============================================================
+2026-03-11 10:33:20 - INFO - 🚀 Testing application initialization...
+2026-03-11 10:33:21 - INFO - ✅ App Initialization: PASS
+2026-03-11 10:33:21 - INFO -    Details: Application initialized successfully
+2026-03-11 10:33:21 - INFO - 
+============================================================
+2026-03-11 10:33:21 - INFO - Running: UI Components
+2026-03-11 10:33:21 - INFO - ============================================================
+2026-03-11 10:33:21 - INFO - 🎨 Testing UI components...
+2026-03-11 10:33:21 - INFO - ✅ UI Component - CTkFrame: PASS
+2026-03-11 10:33:21 - INFO -    Details: Widget created successfully
+2026-03-11 10:33:21 - INFO - ✅ UI Component - CTkLabel: PASS
+2026-03-11 10:33:21 - INFO -    Details: Widget created successfully
+2026-03-11 10:33:21 - INFO - ✅ UI Component - CTkButton: PASS
+2026-03-11 10:33:21 - INFO -    Details: Widget created successfully
+2026-03-11 10:33:21 - INFO - ✅ UI Component - CTkEntry: PASS
+2026-03-11 10:33:21 - INFO -    Details: Widget created successfully
+2026-03-11 10:33:21 - INFO - ✅ UI Component - CTkComboBox: PASS
+2026-03-11 10:33:21 - INFO -    Details: Widget created successfully
+2026-03-11 10:33:21 - INFO - ✅ UI Component - CTkCheckBox: PASS
+2026-03-11 10:33:21 - INFO -    Details: Widget created successfully
+2026-03-11 10:33:21 - INFO - ✅ UI Component - CTkTextbox: PASS
+2026-03-11 10:33:21 - INFO -    Details: Widget created successfully
+2026-03-11 10:33:21 - INFO - 
+============================================================
+2026-03-11 10:33:21 - INFO - Running: Main App UI Interactions
+2026-03-11 10:33:21 - INFO - ============================================================
+2026-03-11 10:33:21 - INFO - 🖱️ Testing main application UI interactions...
+2026-03-11 10:33:21 - INFO - 🚀 Testing application initialization...
+2026-03-11 10:33:22 - INFO - ✅ App Initialization: PASS
+2026-03-11 10:33:22 - INFO -    Details: Application initialized successfully
+2026-03-11 10:33:22 - INFO - 
+============================================================
+2026-03-11 10:33:22 - INFO - Running: Dialog Interactions
+2026-03-11 10:33:22 - INFO - ============================================================
+2026-03-11 10:33:22 - INFO - 🪟 Testing dialog interactions...
+2026-03-11 10:33:22 - INFO - ✅ Add Part Dialog Interaction: PASS
+2026-03-11 10:33:22 - INFO -    Details: Execution time: 0.489s
+2026-03-11 10:33:23 - INFO - ✅ Machines Dialog Interaction: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.167s
+2026-03-11 10:33:23 - INFO - 
+============================================================
+2026-03-11 10:33:23 - INFO - Running: Data Operations
+2026-03-11 10:33:23 - INFO - ============================================================
+2026-03-11 10:33:23 - INFO - 📊 Testing data operations with UI...
+2026-03-11 10:33:23 - INFO - ✅ Filter macchina_filter: PASS
+2026-03-11 10:33:23 - INFO -    Details: Set to: Tutte
+2026-03-11 10:33:23 - INFO - ✅ Filter tipo_filter: PASS
+2026-03-11 10:33:23 - INFO -    Details: Set to: Elettrico
+2026-03-11 10:33:23 - INFO - ✅ Filter criticita_filter: PASS
+2026-03-11 10:33:23 - INFO -    Details: Set to: Alta
+2026-03-11 10:33:23 - INFO - ✅ Apply Filter: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.009s
+2026-03-11 10:33:23 - INFO - ✅ Reset Filter: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.009s
+2026-03-11 10:33:23 - INFO - 
+============================================================
+2026-03-11 10:33:23 - INFO - Running: Database Operations
+2026-03-11 10:33:23 - INFO - ============================================================
+2026-03-11 10:33:23 - INFO - 🗄️ Testing database operations...
+2026-03-11 10:33:23 - INFO - ✅ Initialize Database: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.000s
+2026-03-11 10:33:23 - INFO - ✅ Initialize Machines Database: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.000s
+2026-03-11 10:33:23 - INFO - ✅ Load Data: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.010s
+2026-03-11 10:33:23 - INFO - ✅ Reset Filters: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.010s
+2026-03-11 10:33:23 - INFO - 
+============================================================
+2026-03-11 10:33:23 - INFO - Running: Edge Cases
+2026-03-11 10:33:23 - INFO - ============================================================
+2026-03-11 10:33:23 - INFO - 🔍 Testing edge cases and boundary conditions...
+2026-03-11 10:33:23 - INFO - ✅ Long String Test: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.000s
+2026-03-11 10:33:23 - INFO - ✅ Special Characters Test: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.000s
+2026-03-11 10:33:23 - INFO - ✅ Numeric Boundaries Test: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.000s
+2026-03-11 10:33:23 - INFO - 
+============================================================
+2026-03-11 10:33:23 - INFO - Running: Fuzz Input Testing
+2026-03-11 10:33:23 - INFO - ============================================================
+2026-03-11 10:33:23 - INFO - 🎲 Testing fuzz input...
+2026-03-11 10:33:23 - INFO - ✅ Fuzz Input Test 1: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.000s
+2026-03-11 10:33:23 - INFO - ✅ Fuzz Input Test 2: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.000s
+2026-03-11 10:33:23 - INFO - ✅ Fuzz Input Test 3: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.000s
+2026-03-11 10:33:23 - INFO - ✅ Fuzz Input Test 4: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.000s
+2026-03-11 10:33:23 - INFO - ✅ Fuzz Input Test 5: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.000s
+2026-03-11 10:33:23 - INFO - ✅ Fuzz Input Test 6: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.000s
+2026-03-11 10:33:23 - INFO - ✅ Fuzz Input Test 7: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.000s
+2026-03-11 10:33:23 - INFO - ✅ Fuzz Input Test 8: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.000s
+2026-03-11 10:33:23 - INFO - ✅ Fuzz Input Test 9: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.000s
+2026-03-11 10:33:23 - INFO - 
+============================================================
+2026-03-11 10:33:23 - INFO - Running: Error Handling
+2026-03-11 10:33:23 - INFO - ============================================================
+2026-03-11 10:33:23 - INFO - 🛡️ Testing error handling...
+2026-03-11 10:33:23 - INFO - ✅ File Not Found Handling: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.000s
+2026-03-11 10:33:23 - INFO - ✅ Invalid Data Handling: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.000s
+2026-03-11 10:33:23 - INFO - 
+============================================================
+2026-03-11 10:33:23 - INFO - Running: Performance Testing
+2026-03-11 10:33:23 - INFO - ============================================================
+2026-03-11 10:33:23 - INFO - ⚡ Testing application performance...
+2026-03-11 10:33:23 - INFO - ✅ Widget Creation Performance: PASS
+2026-03-11 10:33:23 - INFO -    Details: Created 200 widgets in 0.254s
+2026-03-11 10:33:23 - INFO - ✅ Widget Destruction Performance: PASS
+2026-03-11 10:33:23 - INFO -    Details: Destroyed 200 widgets in 0.161s
+2026-03-11 10:33:23 - INFO - ✅ Data Loading Performance: PASS
+2026-03-11 10:33:23 - INFO -    Details: Execution time: 0.010s
+2026-03-11 10:33:23 - INFO - ✅ Data Loading Performance: PASS
+2026-03-11 10:33:23 - INFO -    Details: Data loaded in 0.010s
+2026-03-11 10:33:23 - INFO - 
+============================================================
+2026-03-11 10:33:23 - INFO - Running: Memory Usage
+2026-03-11 10:33:23 - INFO - ============================================================
+2026-03-11 10:33:23 - INFO - 💾 Testing memory usage...
+2026-03-11 10:33:23 - ERROR - 💥 CRASH DETECTED - Memory Usage Test
+2026-03-11 10:33:23 - ERROR -    Context: 
+2026-03-11 10:33:23 - ERROR -    Error: No module named 'psutil'
+2026-03-11 10:33:23 - ERROR -    Stack Trace:
+Traceback (most recent call last):
+  File "C:\Users\fraca\Desktop\programma manutenzione\ricambi\CascadeProjects\windsurf-project\auto_test_runner.py", line 355, in test_memory_usage
+    import psutil
+ModuleNotFoundError: No module named 'psutil'
+
+2026-03-11 10:33:23 - INFO - 
+================================================================================
+2026-03-11 10:33:23 - INFO - 📊 AUTOMATIC QA TEST REPORT
+2026-03-11 10:33:23 - INFO - ================================================================================
+2026-03-11 10:33:23 - INFO - Total Tests: 11
+2026-03-11 10:33:23 - INFO - Passed: 10 ✅
+2026-03-11 10:33:23 - INFO - Failed: 1 ❌
+2026-03-11 10:33:23 - INFO - Warnings: 0 ⚠️
+2026-03-11 10:33:23 - INFO - Total Execution Time: 2.70 seconds
+2026-03-11 10:33:23 - INFO - Crashes Detected: 1 💥
+2026-03-11 10:33:23 - INFO - 
+💥 CRASH SUMMARY:
+2026-03-11 10:33:23 - INFO - 1. Memory Usage Test: No module named 'psutil'
+2026-03-11 10:33:23 - INFO - 
+📄 Detailed log saved to: auto_test_report_20260311_103320.log
+2026-03-11 10:33:23 - INFO - 🌐 HTML report saved to: auto_test_report.html
